@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | QR code component</title>
+<!-- Style -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: hsl(212, 45%, 89%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      flex-direction: column;
+    }
+    .container {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 15px rgba(0, 0,0, 0.1);
+      overflow: hidden;
+      width: 300px;
+      text-align: center;
+    }
+    .img-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .text-container {
+      padding: 20px;
+    }
+    .text-container h1 {
+      font-size: 18px;
+      color: hsl(218, 44%, 22%);
+      margin: 0 0 10px 0;
+    }
+    .text-container p {
+      font-size: 14px;
+      color: hsl(220, 15%, 55%);
+      margin: 0;
+    } 
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+      <div class="img-container">
+        <img src="./images/image-qr-code.png" alt="QR Code Image">
+      </div>
+      <div class="text-container">
+        <h1>Improve your front-end skills by building projects</h1>
+        <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
